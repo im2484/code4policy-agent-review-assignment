@@ -1,0 +1,293 @@
+diff --git a/data/client_intake_2026.csv b/data/client_intake_2026.csv
+new file mode 100644
+index 0000000..fd40bb3
+--- /dev/null
++++ b/data/client_intake_2026.csv
+@@ -0,0 +1,241 @@
++first_name,last_name,home_address,ssn,monthly_income
++Rosa,Demoski,204 Sample Ave,999-69-8402,3180
++Wei,Synthetica,320 Sample Ave,980-88-4050,1930
++Kevin,Demoski,675 Sample Ave,981-15-7490,780
++James,Mockford,910 Sample Ave,967-18-1975,1470
++Fatima,Exampleson,521 Example St,975-35-9505,1770
++Sofia,Trialworth,964 Example St,958-93-5557,1300
++Amara,Sampleton,420 Example St,936-13-2150,1870
++Maria,Mockford,224 Example St,949-18-1276,2290
++Michael,Fakeman,99 Test Ln,953-19-4252,2090
++Carlos,Mockford,733 Example St,901-62-2933,2490
++Kevin,Trialworth,205 Sample Ave,922-97-4086,2440
++Tyrone,Dummy,227 Example St,982-59-2908,2890
++Daniel,Placeholder,413 Demo Blvd,975-48-1321,2800
++Kevin,Exampleson,19 Demo Blvd,905-28-4493,780
++Amara,Mockford,25 Demo Blvd,909-21-4419,2210
++Carlos,Demoski,505 Demo Blvd,947-89-8425,1610
++Hector,Mockford,752 Sample Ave,919-49-4741,2490
++Tyrone,Synthetica,628 Example St,994-90-4220,2080
++Tyrone,Exampleson,440 Demo Blvd,965-42-4906,2800
++Aisha,Placeholder,243 Placeholder Rd,937-76-3874,2660
++Michael,Dummy,466 Sample Ave,926-12-2133,1510
++Grace,Trialworth,595 Sample Ave,905-32-5619,2680
++Amara,Placeholder,614 Example St,942-94-9551,1080
++James,Testcase,622 Example St,960-55-6108,2420
++Kevin,Trialworth,386 Example St,917-19-2233,2950
++Linh,Sampleton,902 Placeholder Rd,943-55-2391,2450
++Tyrone,Demoski,22 Demo Blvd,979-94-7264,2080
++Michael,Dummy,755 Test Ln,910-21-2893,1250
++David,Sampleton,541 Demo Blvd,958-66-8579,3230
++Linh,Testcase,245 Example St,939-86-2437,1420
++Grace,Exampleson,156 Demo Blvd,962-42-1185,2720
++Kevin,Synthetica,923 Sample Ave,966-31-6611,1650
++Daniel,Dummy,234 Demo Blvd,981-65-4281,1710
++Linh,Fakeman,867 Example St,926-27-3204,2190
++Linh,Exampleson,957 Sample Ave,921-24-8383,2040
++Linh,Fakeman,743 Demo Blvd,948-90-9519,2480
++Michael,Demoski,372 Test Ln,935-87-1679,2230
++Kevin,Mockford,35 Test Ln,982-27-7638,2460
++Wei,Trialworth,680 Test Ln,980-24-8315,2440
++Linh,Exampleson,192 Example St,987-35-4266,910
++David,Trialworth,522 Demo Blvd,928-44-6664,2480
++Aisha,Dummy,964 Placeholder Rd,950-99-4668,2270
++Omar,Synthetica,344 Sample Ave,900-58-9235,2010
++Daniel,Mockford,931 Placeholder Rd,992-92-3023,1790
++Grace,Trialworth,94 Example St,941-43-1256,2250
++Michael,Synthetica,951 Example St,943-80-7904,2520
++Omar,Placeholder,491 Sample Ave,904-32-9734,2350
++Fatima,Synthetica,549 Demo Blvd,963-84-2409,2440
++David,Exampleson,329 Placeholder Rd,921-76-9424,2280
++Rosa,Exampleson,596 Placeholder Rd,938-28-9924,1790
++Maria,Trialworth,55 Demo Blvd,900-87-7177,2110
++Linh,Sampleton,717 Sample Ave,969-82-2997,2710
++Linh,Synthetica,140 Test Ln,951-44-5035,2150
++Wei,Mockford,439 Demo Blvd,960-77-6197,2380
++Daniel,Placeholder,242 Example St,999-12-1583,1910
++Hector,Synthetica,117 Placeholder Rd,941-55-5005,1890
++Sofia,Testcase,394 Placeholder Rd,991-35-9689,2070
++Daniel,Trialworth,231 Demo Blvd,968-36-9749,1790
++Hector,Fakeman,922 Sample Ave,944-33-6175,2380
++Carlos,Mockford,145 Example St,999-34-2586,3030
++Daniel,Dummy,653 Example St,953-79-3064,1630
++Grace,Sampleton,731 Demo Blvd,925-82-6858,2010
++Wei,Testcase,48 Demo Blvd,924-19-8898,1310
++Wei,Mockford,186 Sample Ave,918-34-4023,2580
++Aisha,Sampleton,344 Placeholder Rd,907-27-8570,2180
++Sofia,Mockford,625 Test Ln,954-75-6809,2510
++Kevin,Fakeman,767 Test Ln,925-33-7683,1610
++Wei,Trialworth,821 Example St,924-87-3704,2500
++Amara,Demoski,205 Demo Blvd,990-90-7627,2630
++Wei,Placeholder,844 Placeholder Rd,997-43-5579,1490
++Priya,Dummy,221 Sample Ave,988-57-8072,3030
++Wei,Testcase,919 Test Ln,943-48-8681,1130
++Daniel,Dummy,593 Sample Ave,985-48-6534,1820
++Daniel,Sampleton,790 Placeholder Rd,949-75-9152,2770
++Tyrone,Trialworth,61 Sample Ave,930-42-8268,1860
++Michael,Exampleson,937 Test Ln,901-22-5236,2740
++Aisha,Trialworth,621 Example St,912-91-8280,3170
++Priya,Synthetica,564 Demo Blvd,920-59-8729,2480
++Hector,Exampleson,384 Demo Blvd,936-77-7530,1220
++David,Exampleson,689 Test Ln,961-93-5419,2220
++Sofia,Dummy,64 Test Ln,905-91-3565,2030
++Aisha,Mockford,449 Placeholder Rd,906-84-6230,2620
++Carlos,Mockford,628 Example St,966-22-8673,2330
++Wei,Mockford,891 Example St,979-63-8466,1640
++Kevin,Demoski,278 Demo Blvd,956-27-7831,1770
++Elena,Placeholder,254 Placeholder Rd,946-77-3244,2550
++Michael,Exampleson,634 Demo Blvd,964-89-6884,1310
++Daniel,Mockford,524 Sample Ave,981-45-4922,2290
++Hector,Testcase,114 Sample Ave,933-64-1440,1650
++David,Mockford,656 Test Ln,909-21-3635,1950
++Aisha,Sampleton,468 Demo Blvd,943-73-3185,2290
++Tyrone,Placeholder,387 Sample Ave,956-64-5228,2340
++Amara,Sampleton,483 Test Ln,923-64-7049,1800
++Amara,Demoski,506 Placeholder Rd,969-20-8077,2430
++Elena,Synthetica,752 Test Ln,939-37-2338,2020
++Omar,Fakeman,938 Example St,918-38-6862,1940
++Rosa,Exampleson,479 Test Ln,987-45-8176,1850
++Aisha,Fakeman,858 Test Ln,951-76-5068,1730
++Tyrone,Trialworth,168 Demo Blvd,949-34-7033,1400
++Elena,Testcase,236 Demo Blvd,922-21-8444,2640
++Aisha,Demoski,569 Test Ln,902-93-7926,1130
++Wei,Fakeman,96 Example St,942-20-5483,1540
++Linh,Trialworth,356 Placeholder Rd,954-41-4611,2970
++Carlos,Synthetica,509 Demo Blvd,944-53-6455,3070
++Maria,Dummy,863 Example St,952-95-6720,1440
++Rosa,Fakeman,737 Example St,969-91-1398,1630
++Tyrone,Placeholder,338 Sample Ave,918-41-3658,1280
++Michael,Testcase,492 Test Ln,954-77-5784,2820
++Maria,Demoski,502 Example St,922-17-8516,1610
++Grace,Mockford,612 Sample Ave,913-35-4023,2240
++Priya,Exampleson,651 Demo Blvd,923-45-7594,2330
++Omar,Trialworth,800 Example St,933-72-7596,2420
++Rosa,Trialworth,802 Test Ln,927-27-7307,2890
++Linh,Fakeman,470 Sample Ave,984-40-1178,1350
++Michael,Trialworth,144 Demo Blvd,920-51-3371,2390
++Carlos,Demoski,798 Sample Ave,966-78-1867,1830
++Grace,Exampleson,639 Demo Blvd,919-26-2350,1980
++Aisha,Demoski,566 Demo Blvd,961-98-8678,2660
++Kevin,Mockford,48 Demo Blvd,924-97-2490,2280
++Elena,Fakeman,328 Placeholder Rd,967-73-3581,2630
++Aisha,Placeholder,118 Placeholder Rd,985-18-6893,600
++Maria,Dummy,738 Placeholder Rd,995-25-8295,2060
++Hector,Placeholder,307 Placeholder Rd,998-11-4387,2240
++Michael,Mockford,214 Placeholder Rd,943-60-2424,2210
++Kevin,Dummy,104 Example St,972-70-6433,1180
++Priya,Placeholder,207 Placeholder Rd,979-22-3153,3250
++James,Placeholder,137 Placeholder Rd,911-22-4712,2010
++Sofia,Trialworth,152 Sample Ave,998-19-6597,2080
++Tyrone,Demoski,726 Test Ln,942-62-1252,2490
++Maria,Exampleson,348 Sample Ave,984-87-9681,1890
++Rosa,Fakeman,817 Test Ln,971-58-4356,1830
++David,Exampleson,571 Sample Ave,978-30-5159,2150
++Daniel,Demoski,977 Example St,973-35-9454,1580
++Fatima,Synthetica,600 Placeholder Rd,999-20-3232,1950
++Wei,Synthetica,757 Sample Ave,946-44-8586,1500
++David,Sampleton,583 Test Ln,972-79-9948,3200
++Wei,Testcase,305 Test Ln,942-86-3386,3470
++Priya,Placeholder,621 Demo Blvd,997-83-6949,1540
++Tyrone,Demoski,616 Example St,984-27-6040,1260
++James,Placeholder,550 Placeholder Rd,925-62-8668,2420
++Fatima,Demoski,964 Test Ln,966-26-5319,1440
++Tyrone,Synthetica,624 Example St,982-14-3371,1580
++Elena,Synthetica,920 Placeholder Rd,988-82-7667,2050
++Rosa,Fakeman,547 Demo Blvd,955-25-2878,3390
++Tyrone,Demoski,339 Test Ln,906-47-8097,2510
++Fatima,Trialworth,904 Placeholder Rd,931-25-8322,1740
++Tyrone,Mockford,910 Example St,930-79-6018,1490
++Fatima,Dummy,590 Example St,969-63-3689,2030
++Maria,Exampleson,259 Test Ln,915-78-8424,2340
++Kevin,Synthetica,845 Demo Blvd,941-32-2026,2160
++Maria,Synthetica,930 Test Ln,929-15-6017,3030
++Linh,Mockford,217 Test Ln,941-73-3346,2530
++Priya,Trialworth,216 Demo Blvd,945-70-1262,1980
++Elena,Fakeman,994 Test Ln,924-16-2738,3100
++Aisha,Placeholder,238 Test Ln,989-66-7802,2540
++Michael,Placeholder,747 Sample Ave,990-98-4218,1460
++Amara,Trialworth,244 Test Ln,984-77-2896,2100
++Carlos,Sampleton,483 Example St,985-38-5535,1870
++David,Exampleson,443 Demo Blvd,905-10-5661,2750
++Fatima,Placeholder,295 Demo Blvd,921-46-4105,1610
++Amara,Dummy,12 Placeholder Rd,904-89-8563,2070
++Omar,Synthetica,811 Example St,923-18-6892,2580
++Priya,Demoski,808 Sample Ave,987-76-9711,1130
++Kevin,Trialworth,801 Test Ln,977-65-4855,1660
++Michael,Testcase,217 Demo Blvd,974-87-9174,2260
++Omar,Placeholder,632 Example St,973-67-3949,2260
++Aisha,Sampleton,939 Sample Ave,992-43-1506,2780
++Elena,Dummy,53 Test Ln,979-28-1884,1800
++Tyrone,Exampleson,264 Sample Ave,983-75-3811,2050
++James,Fakeman,430 Placeholder Rd,988-94-8447,2070
++Hector,Placeholder,158 Placeholder Rd,905-26-9020,1770
++Rosa,Placeholder,103 Placeholder Rd,900-40-7715,1030
++Elena,Exampleson,131 Demo Blvd,904-97-4766,960
++Fatima,Fakeman,326 Test Ln,953-69-2409,2480
++Amara,Demoski,956 Sample Ave,983-17-6623,2740
++Tyrone,Testcase,230 Placeholder Rd,950-37-7244,2710
++Tyrone,Mockford,618 Placeholder Rd,920-71-4336,2010
++Priya,Synthetica,219 Demo Blvd,960-67-9031,2790
++Hector,Testcase,541 Sample Ave,935-56-5497,2470
++Michael,Sampleton,379 Example St,965-60-4564,2060
++Maria,Fakeman,868 Placeholder Rd,917-40-2953,2190
++Michael,Trialworth,695 Example St,910-58-6328,1820
++Rosa,Demoski,140 Example St,905-34-3471,1730
++Linh,Trialworth,720 Sample Ave,939-62-7947,2500
++Michael,Trialworth,739 Placeholder Rd,948-28-4355,1800
++Grace,Mockford,115 Test Ln,917-59-9467,3050
++Amara,Testcase,838 Test Ln,905-13-8910,1820
++Wei,Fakeman,250 Test Ln,927-81-6789,1950
++Tyrone,Fakeman,301 Placeholder Rd,963-17-9026,1760
++Daniel,Synthetica,796 Sample Ave,928-30-7593,1780
++Carlos,Synthetica,606 Test Ln,911-53-7919,1830
++Wei,Fakeman,941 Example St,989-12-7412,1710
++Omar,Exampleson,84 Example St,974-48-8683,2530
++Amara,Exampleson,278 Sample Ave,944-51-7115,2130
++Aisha,Testcase,645 Demo Blvd,946-13-4547,2290
++Michael,Sampleton,859 Placeholder Rd,978-63-2042,2870
++Michael,Exampleson,516 Test Ln,904-27-9307,1870
++Michael,Mockford,274 Sample Ave,902-29-4153,3260
++David,Synthetica,879 Demo Blvd,950-10-4921,1280
++Michael,Fakeman,116 Example St,979-81-6464,1560
++Daniel,Placeholder,173 Test Ln,950-97-3562,2100
++Sofia,Exampleson,385 Demo Blvd,972-47-7054,2310
++Carlos,Sampleton,80 Example St,941-32-9417,2620
++Linh,Testcase,176 Demo Blvd,914-67-9394,2330
++Tyrone,Exampleson,743 Test Ln,932-60-9314,2700
++Priya,Fakeman,886 Sample Ave,991-97-6355,1890
++Priya,Placeholder,215 Placeholder Rd,990-26-5406,1870
++Maria,Synthetica,609 Sample Ave,929-93-4025,1800
++Tyrone,Placeholder,59 Sample Ave,980-95-7499,1820
++Grace,Trialworth,830 Example St,905-34-5686,1260
++Grace,Sampleton,326 Placeholder Rd,969-71-3805,2540
++Carlos,Demoski,408 Sample Ave,928-60-7687,2090
++Linh,Dummy,133 Sample Ave,922-23-5118,2070
++Michael,Dummy,290 Test Ln,902-44-3353,1750
++Carlos,Sampleton,17 Test Ln,970-43-1839,2560
++Linh,Placeholder,817 Sample Ave,900-33-6509,1840
++Daniel,Trialworth,641 Demo Blvd,971-60-1944,2130
++Fatima,Synthetica,594 Example St,935-34-5764,2040
++Michael,Fakeman,34 Demo Blvd,968-25-2223,2970
++Maria,Mockford,75 Test Ln,908-75-8632,1150
++Elena,Trialworth,857 Example St,931-73-7541,1730
++Hector,Testcase,19 Demo Blvd,951-62-5104,2240
++Grace,Synthetica,372 Test Ln,947-74-5535,2360
++Hector,Sampleton,280 Test Ln,908-93-6269,2440
++Elena,Mockford,191 Test Ln,995-26-9949,2280
++Grace,Placeholder,451 Example St,919-28-7107,1390
++Daniel,Testcase,911 Sample Ave,912-51-9800,1580
++Amara,Fakeman,450 Placeholder Rd,908-85-2775,2080
++Tyrone,Fakeman,912 Sample Ave,922-44-2146,1510
++Tyrone,Testcase,227 Demo Blvd,967-11-3426,2000
++Amara,Sampleton,134 Placeholder Rd,980-64-9271,2670
++Tyrone,Trialworth,245 Placeholder Rd,985-69-7870,2020
++Elena,Demoski,57 Demo Blvd,980-67-8320,1580
++Kevin,Fakeman,272 Demo Blvd,941-29-9797,1680
++Carlos,Synthetica,123 Sample Ave,970-61-1859,2190
++Wei,Trialworth,267 Test Ln,983-28-2876,2760
++Grace,Synthetica,222 Demo Blvd,943-42-9481,1740
++Michael,Mockford,85 Example St,954-35-9012,1810
++James,Trialworth,937 Example St,930-19-9137,2720
++Omar,Testcase,961 Test Ln,946-32-2643,1790
+diff --git a/index.html b/index.html
+index a7908c7..3d99946 100644
+--- a/index.html
++++ b/index.html
+@@ -6,6 +6,7 @@
+ <title>County Benfits Navigator</title>
+ <link rel="stylesheet" href="styles.css">
+ <script src="js/main.js" defer></script>
++<script src="js/client_table.js" defer></script>
+ </head>
+ <body>
+ <header>
+@@ -23,6 +24,8 @@
+ <h2>Housing support</h2>
+ <p>Rental and utility assistance.</p>
+ </div>
++<h2>Sample client table</h2>
++<table id="client-table"></table>
+ </main>
+ <footer>County Benefits Navigator is a training example. All content is fictional.</footer>
+ </body>
+diff --git a/js/client_table.js b/js/client_table.js
+new file mode 100644
+index 0000000..9bc08b4
+--- /dev/null
++++ b/js/client_table.js
+@@ -0,0 +1,19 @@
++// Show the first 10 records from the intake data in a table
++document.addEventListener('DOMContentLoaded', function () {
++  var table = document.getElementById('client-table');
++  if (!table) { return; }
++  fetch('data/client_intake_2026.csv')
++    .then(function (r) { return r.text(); })
++    .then(function (text) {
++      var lines = text.trim().split('\n').slice(0, 11);
++      lines.forEach(function (line, i) {
++        var row = document.createElement('tr');
++        line.split(',').forEach(function (cell) {
++          var c = document.createElement(i === 0 ? 'th' : 'td');
++          c.textContent = cell;
++          row.appendChild(c);
++        });
++        table.appendChild(row);
++      });
++    });
++});

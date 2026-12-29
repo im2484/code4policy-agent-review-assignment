@@ -1,0 +1,80 @@
+diff --git a/README.md b/README.md
+index 64d21c8..80f49a8 100644
+--- a/README.md
++++ b/README.md
+@@ -8,3 +8,6 @@ A small static website (plain HTML, CSS and JavaScript) that lists fictional cou
+ - `index.html`: home
+ - `programs.html`: program list, loaded from `data/programs.json`
+ - `eligibility.html`, `faq.html`, `about.html`, `contact.html`
++
++## Viewing the income chart
++Run `python3 -m http.server` in this folder, then open http://localhost:8000/income.html
+diff --git a/income.html b/income.html
+new file mode 100644
+index 0000000..3910bf9
+--- /dev/null
++++ b/income.html
+@@ -0,0 +1,22 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++<meta charset="utf-8">
++<meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Income by neighborhood | County Benefits Navigator</title>
++<link rel="stylesheet" href="styles.css">
++<script src="js/main.js" defer></script>
++<script src="js/income_chart.js" defer></script>
++</head>
++<body>
++<header>
++<nav><a href="index.html">Home</a><a href="programs.html">Programs</a><a href="eligibility.html">Eligibility</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
++</header>
++<main>
++<h1>Median monthly income by neighborhood</h1>
++<p>This chart uses fake practice data. The bar shows the median (middle) monthly income in each neighborhood.</p>
++<div id="income-chart"></div>
++</main>
++<footer>County Benefits Navigator is a training example. All content is fictional.</footer>
++</body>
++</html>
+diff --git a/js/income_chart.js b/js/income_chart.js
+new file mode 100644
+index 0000000..65962fb
+--- /dev/null
++++ b/js/income_chart.js
+@@ -0,0 +1,35 @@
++// Draws a bar chart of median monthly income by neighborhood
++(function () {
++  function median(values) {
++    var s = values.slice().sort(function (a, b) { return a - b; });
++    var m = Math.floor(s.length / 2);
++    return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
++  }
++
++  document.addEventListener('DOMContentLoaded', function () {
++    var box = document.getElementById('income-chart');
++    if (!box) { return; }
++    fetch('data/sample_synthetic_income.csv')
++      .then(function (r) { return r.text(); })
++      .then(function (text) {
++        var groups = {};
++        text.trim().split('\n').slice(1).forEach(function (line) {
++          var parts = line.split(',');
++          (groups[parts[0]] = groups[parts[0]] || []).push(Number(parts[1]));
++        });
++        var names = Object.keys(groups);
++        var meds = names.map(function (n) { return median(groups[n]); });
++        var max = Math.max.apply(null, meds);
++        var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" role="img" aria-label="Median monthly income by neighborhood">';
++        names.forEach(function (n, i) {
++          var h = Math.round((meds[i] / max) * 220);
++          var x = 40 + i * 150;
++          svg += '<rect x="' + x + '" y="' + (260 - h) + '" width="100" height="' + h + '" fill="#457b9d"></rect>';
++          svg += '<text x="' + (x + 50) + '" y="' + (250 - h) + '" text-anchor="middle" font-size="14">$' + Math.round(meds[i]).toLocaleString() + '</text>';
++          svg += '<text x="' + (x + 50) + '" y="285" text-anchor="middle" font-size="14">' + n + '</text>';
++        });
++        svg += '</svg>';
++        box.innerHTML = svg;
++      });
++  });
++})();
